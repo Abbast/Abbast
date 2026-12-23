@@ -1,8 +1,7 @@
 ## Hello there! 
-- 👋 Hi, I’m @Abbast
-- 👀 I’m interested in applying machine learning and data analytics methods to societal/environmental issues: education, energy, climate science, etc.
-- 🌱 I’m currently learning the following data platforms: dbt (data transformation and documentation), Databricks (warehousing)
-- 💞️ I’m always looking to gain more experience on data science projects!
+- 👋 Greetings friends! I’m @Abbast
+- 👀 By interest, I'm an applied mathematician interested in applying machine learning algorithms and analytical methods to problems in: education, energy, climate science, health care, et cetera.
+- 🌱 I’m currently learning the following data platforms: dbt for data transformation and Databricks for warehousing
 - 📫 How to reach me; email: tawfikab@gmail.com
 <!---
 Abbast/Abbast is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
